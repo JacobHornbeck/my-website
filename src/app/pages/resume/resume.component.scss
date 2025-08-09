@@ -1,0 +1,80 @@
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.body {
+    margin: 4rem auto;
+    max-width: 1000px;
+    box-shadow: 4px 4px 15px darkslategray;
+    display: grid;
+    grid-template-columns: 300px 700px;
+}
+h2, h3, p {
+    margin: 0;
+}
+h1 {
+    margin: 5px 0 0 0;
+    grid-column: span 3;
+    font-size: 1.75rem;
+}
+#skills h2 {
+    padding-bottom: 0.2rem;
+}
+ul {
+    margin: 0.4rem 0 0;
+    padding-inline-start: 30px;
+}
+section {
+    padding: 1rem;
+}
+#work-experience {
+    margin-top: 1rem;
+}
+#contact > span, h2 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#contact > span {
+    margin-left: 0.5rem;
+    margin-top: 0.25rem;
+}
+.work, .schooling, .project {
+    position: relative;
+}
+.job-title, .degree-name, .location {
+    display: inline-block;
+}
+.employer, .school-name, .project-link {
+    display: block;
+}
+.dates, .graduation-year {
+    position: absolute;
+    top: 0; right: 0;
+    padding: 1.1rem;
+}
+.employer, .dates, .school-name, .location {
+    font-style: italic;
+}
+.location {
+    margin-left: 0.5rem;
+}
+.start-date::after {
+    content: '';
+    display: inline-block;
+    width: 0.75rem;
+    height: 1px;
+    margin: 0.35rem;
+    margin-right: 0;
+    background-color: black;
+}
+
+
+#left-part {
+    background-color: royalblue;
+    color: white;
+    height: 100%;
+}
+a {
+    color: aqua;
+}

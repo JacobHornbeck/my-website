@@ -1,0 +1,81 @@
+* {
+    font-family: sans-serif;
+    &:not(h1, h2) {
+        font-size: 1.1rem;
+        line-height: 1.5rem;
+    }
+}
+.body {
+    margin: 4rem auto;
+    max-width: 1000px;
+    box-shadow: 4px 4px 15px darkslategray;
+    padding: 1.5rem 1.5rem 2.5rem;
+    border-radius: 10px;
+    @media print {
+        margin: 0 1.5rem;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    section > section, section#contact,
+    section#summary, section#skills > ul {
+        margin: 0 1.5rem;
+    }
+}
+#contact {
+    h1 {
+        margin: 1.5rem 0 0.25rem;
+    }
+    span {
+        display: block;
+        margin-left: 15px;
+    }
+}
+#summary p {
+    font-size: 1.1rem;
+    line-height: 1.5rem;
+}
+#skills ul {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    height: 9rem;
+    padding-top: 0.5rem;
+    li { width: calc(50% - 30px); }
+}
+#education h2 {
+    break-before: always;
+    @media print {
+        padding-top: 3.5rem;
+    }
+}
+h2 {
+    border-bottom: 4px solid midnightblue;
+    box-shadow: 0px 4px 4px -4px darkslategray;
+    padding: 10px 1rem;
+    margin: 0.5rem 0;
+    width: 94%;
+}
+.work, .schooling, .project {
+    position: relative;
+    padding-top: 0.5rem;
+    ul {
+        margin: 0.4rem 0 0;
+    }
+    h3, .location {
+        display: inline;
+    }
+    .location, .employer, .school-name, .project-type {
+        font-style: italic;
+        margin-left: 0.5rem;
+    }
+    .employer, .school-name, .project-type {
+        display: block;
+    }
+    .dates, .graduation-year, .project-link {
+        position: absolute;
+        top: 0; right: 0;
+        padding: 0.75rem;
+    }
+}

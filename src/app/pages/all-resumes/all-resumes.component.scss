@@ -1,0 +1,19 @@
+.body {
+    position: relative;
+}
+ul {
+    position: absolute;
+    top: -30px;
+    right: 1rem;
+    display: flex;
+    gap: 0.5rem;
+    list-style-type: none;
+    
+    li a {
+        text-decoration: none;
+        padding: 0.5rem;
+        &.active-link {
+            border-bottom: 2px solid blue;
+        }
+    }
+}
